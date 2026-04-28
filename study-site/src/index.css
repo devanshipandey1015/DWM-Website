@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+.theme-neon body {
+  filter: saturate(1.15) hue-rotate(8deg);
+}
+
+.theme-calm body {
+  filter: saturate(0.9) brightness(1.02);
+}
+
+.theme-contrast body {
+  filter: contrast(1.22);
+}

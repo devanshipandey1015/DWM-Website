@@ -1,0 +1,32 @@
+export const flashcardsData = {
+  1: [
+    { q: 'Define Data Warehouse.', a: 'A subject-oriented, integrated, time-variant, nonvolatile collection of data for decision making.' },
+    { q: 'OLTP vs OLAP in one line?', a: 'OLTP handles operational transactions; OLAP handles analytical, multidimensional queries.' },
+    { q: 'What are ETL steps?', a: 'Extract data, Transform/Clean/Integrate it, and Load into warehouse (then refresh).' },
+    { q: 'What is Star Schema?', a: 'A central fact table connected directly to denormalized dimension tables.' },
+    { q: 'What is Snowflake Schema?', a: 'A normalized extension of star schema where dimensions are split into sub-tables.' },
+    { q: 'What is Fact Constellation?', a: 'Multiple fact tables sharing dimension tables (also called galaxy schema).' },
+    { q: 'List key OLAP operations.', a: 'Roll-up, Drill-down, Slice, Dice, Pivot, Drill-across, Drill-through.' },
+    { q: 'What is AOI?', a: 'Attribute-Oriented Induction generalizes detailed data into high-level concepts with counts/rules.' },
+  ],
+  2: [
+    { q: 'What is data mining?', a: 'Extraction of interesting and useful patterns from large datasets (core step of KDD).' },
+    { q: 'KDD vs Data Mining?', a: 'KDD is the full process; data mining is a key pattern discovery step inside it.' },
+    { q: 'CRISP-DM phases?', a: 'Business understanding, data understanding, data preparation, modeling, evaluation, deployment.' },
+    { q: 'What is classification?', a: 'Supervised learning to predict class labels based on training data.' },
+    { q: 'What is clustering?', a: 'Unsupervised grouping of similar data points without pre-defined labels.' },
+    { q: 'What is association rule learning?', a: 'Finding co-occurrence relationships among items/attributes.' },
+    { q: 'What is outlier analysis?', a: 'Detecting data objects that deviate from overall patterns.' },
+    { q: 'Major mining issues?', a: 'Scalability, high-dimensional data, noisy/incomplete data, privacy, and pattern evaluation.' },
+  ],
+  3: [
+    { q: 'Apriori property?', a: 'Every non-empty subset of a frequent itemset must also be frequent.' },
+    { q: 'What is support?', a: 'Fraction/count of transactions containing an itemset.' },
+    { q: 'What is confidence?', a: 'support(X∪Y)/support(X), i.e., strength of rule X -> Y.' },
+    { q: 'Apriori join step?', a: 'Generate Ck by self-joining Lk-1.' },
+    { q: 'Apriori prune step?', a: 'Remove candidate if any (k-1)-subset is not in Lk-1.' },
+    { q: 'How does Apriori terminate?', a: 'When no new frequent itemsets are found (candidate set becomes empty).' },
+    { q: 'Why is FP-Growth faster?', a: 'No candidate generation, fewer DB scans, and compact FP-tree structure.' },
+    { q: 'Conditional pattern base?', a: 'Prefix paths co-occurring with a suffix item used to build conditional FP-tree.' },
+  ],
+}

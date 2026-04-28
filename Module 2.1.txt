@@ -1,0 +1,132 @@
+--- Slide 1 ---
+Module 2	
+Data Mining
+
+--- Slide 2 ---
+2
+Fundamentals of Data Mining
+Data Mining is a technical process by which consistent patterns are identified, explored, sorted and organized. Data Mining is used to provide two primary advantages – (i) to give businesses the predictive power to estimate the unknown or future values and (ii) to provide businesses the descriptive power by finding interesting patterns in the data.
+
+--- Slide 3 ---
+Fundamentals of Data Mining
+Data mining which is also known as knowledge discovery in data (KDD) is the process of uncovering patterns and other valuable information from large data sets. Given the evolution of data warehousing technology and the growth of big data, adoption of data mining techniques has rapidly accelerated over the last couple of decades, assisting companies by transforming their raw data into useful knowledge. 
+April 28, 2026
+Data Mining: Concepts and Techniques
+3
+
+--- Slide 4 ---
+Fundamentals of Data Mining
+Data mining has improved organizational decision-making through insightful data analyses. The data mining techniques can be divided into two main purposes; they can either describe the target dataset or they can predict outcomes through the use of machine learning algorithms. These methods are used to organize and filter data, surfacing the most interesting information, from fraud detection to user behaviors, bottlenecks, and even security breaches.
+April 28, 2026
+Data Mining: Concepts and Techniques
+4
+
+--- Slide 5 ---
+Fundamentals of Data Mining
+The purpose of mining the data can be multi-fold which includes:Predicting various outcomesModeling target audienceCollecting the information about the product
+April 28, 2026
+Data Mining: Concepts and Techniques
+5
+
+--- Slide 6 ---
+Benefits of Data Mining
+It helps companies gather reliable informationIt’s an efficient, cost-effective solution compared to other data applicationsIt helps businesses make profitable production and operational adjustments Data mining uses both new and legacy systemsIt helps businesses make informed decisionsIt helps detect credit risks and fraudIt helps data scientists easily analyze enormous amounts of data quickly
+April 28, 2026
+Data Mining: Concepts and Techniques
+6
+
+--- Slide 7 ---
+HOW DOES DATA MINING WORKS?
+Cross-Industry Standard Process for Data Mining (CRISP-DM), is an industry proven way to guide your data mining efforts. As a methodology, it includes descriptions of the typical phases of a project, the tasks involved with each phase, and an explanation of the relationships between these tasks. As a process model, it provides an overview of the data mining life cycle. The CRISP-DM model is flexible and can be customized easily. The life cycle model consists of six phases with arrows indicating the most important and frequent dependencies between phases. 
+April 28, 2026
+Data Mining: Concepts and Techniques
+7
+
+--- Slide 8 ---
+CRISP-DM 
+April 28, 2026
+Data Mining: Concepts and Techniques
+8
+
+--- Slide 9 ---
+CRISP-DM 
+1. Business UnderstandingWhat is our objective? What problem are we trying to solve? What data do we need to solve it?
+April 28, 2026
+Data Mining: Concepts and Techniques
+9
+
+--- Slide 10 ---
+CRISP-DM 
+2. Data UnderstandingOnce the overall objective is determined, proper data needs to be collected. The data must be relevant to subject matter and usually comes from a variety of sources such as sales records, customer surveys, and geo-location data. This phase’s goal is to ensure the data correctly encompasses all necessary data sets to address the objective.
+April 28, 2026
+Data Mining: Concepts and Techniques
+10
+
+--- Slide 11 ---
+CRISP-DM 
+3. Data PreparationExtraction, transformation, and loading — also referred to as ETL. 4. Modeling Data modeling addresses the relevant data set and considers the best statistical and mathematical approach to answering the objective question(s). There are a variety of modeling techniques available, such as classification, clustering, and regression analysis etc.. 
+April 28, 2026
+Data Mining: Concepts and Techniques
+11
+
+--- Slide 12 ---
+CRISP-DM 
+5. Evaluation This is a human-driven phase, as the individual running the project must determine whether the model output sufficiently meets their objectives. If not, a different model can be created, or different data can be prepared.6. DeploymentOnce the data mining model is deemed accurate and successful in answering the objective question, it’s time to put it to use. Deployment can occur in the form of a visual presentation or a report sharing insights. It also can lead to action such as generating a new sales strategy or implementing risk-reduction measures. 
+April 28, 2026
+Data Mining: Concepts and Techniques
+12
+
+--- Slide 13 ---
+DATA MINING TECHNIQUES
+Classification AnalysisAssociation Rule LearningAnomaly or Outlier DetectionClustering AnalysisRegression Analysis
+April 28, 2026
+Data Mining: Concepts and Techniques
+13
+
+--- Slide 14 ---
+Classification Analysis
+Data points are assigned to groups, or classes, based on a specific question or problem to address. For instance, if a consumer packaged goods company wants to optimize its coupon discount strategy for a specific product, it might review inventory levels, sales data, coupon redemption rates, and consumer behavioral data in order to make the best decision possible.
+April 28, 2026
+Data Mining: Concepts and Techniques
+14
+
+--- Slide 15 ---
+Association Rule Learning
+This function seeks to uncover the relationships between data points; it is used to determine whether a specific action or variable has any traits that can be linked to other actions (e.g., business travelers’ room choices and dining habits). A hotelier might use association rule insights to offer room upgrades or food and beverage promotions to attract additional business travelers.
+April 28, 2026
+Data Mining: Concepts and Techniques
+15
+
+--- Slide 16 ---
+Anomaly or Outlier Detection
+Anomaly detection is the process of finding data that doesn’t conform to the pattern. This process can help find instances of fraud and help retailers learn more about spikes, or declines, in the sales of certain products.
+April 28, 2026
+Data Mining: Concepts and Techniques
+16
+
+--- Slide 17 ---
+Clustering Analysis
+Clustering looks for similarities within a data set, separating data points that share common traits into subsets. This is similar to the classification type of analysis in that it groups data points, but, in clustering analysis, the data is not assigned to previously defined groups. Clustering is useful for defining traits within a data set, such as the segmentation of customers based on purchase behavior, need state, life stage, or likely preferences in marketing communication.
+April 28, 2026
+Data Mining: Concepts and Techniques
+17
+
+--- Slide 18 ---
+Regression Analysis
+Regression analysis is about understanding which factors within a data set are most important, which can be ignored, and how these factors interact. With this technique, data miners are able to validate theories such as “when a lot of snow is predicted, more bread and milk will be sold before the storm.”The use of regression analysis maximizes sales, minimizes out-of-stock instances, and helps avoid overstocking which results in product spoilage after the storm.
+April 28, 2026
+Data Mining: Concepts and Techniques
+18
+
+--- Slide 19 ---
+DATA MINING Vs DATA WAREHOUSING
+April 28, 2026
+Data Mining: Concepts and Techniques
+19
+
+--- Slide 20 ---
+DATA MINING Vs DATA WAREHOUSING
+April 28, 2026
+Data Mining: Concepts and Techniques
+20
+
